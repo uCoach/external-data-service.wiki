@@ -5,21 +5,20 @@
 * Response:
    {
     "distance": {
-      "yesterday": "687.4663248062134",
-      "today": "",
-      "last-month": "99681.34694005176",
-      "last-week": "15852.399790853262"
+      "yesterday": "687.46",
+      "today": "283.54",
+      "last-month": "99681.34",
+      "last-week": "15852.39"
     },
-    "status": 200,
     "calories": {
-      "yesterday": "1235.7101938128471",
-      "today": "",
-      "last-month": "46906.68466388149",
-      "last-week": "9442.693891773"
+      "yesterday": "1235.71",
+      "today": "823.32",
+      "last-month": "46906.68",
+      "last-week": "9442.69"
     },
     "steps": {
       "yesterday": "1156",
-      "today": "",
+      "today": "583",
       "last-month": "195590",
       "last-week": "29813"
     }
